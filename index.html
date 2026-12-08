@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6f4ccf">
+  <meta name="description" content="Gemini Notebook × 國小金融教育教師實作工作坊操作網站">
+  <title>Gemini Notebook × 國小金融教育教師工作坊</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="回到頁首">
+      <span class="brand-mark">G</span>
+      <span><b>Gemini Notebook</b><small>金融教育教師工作坊</small></span>
+    </a>
+    <div class="top-actions">
+      <div class="progress-mini" aria-live="polite"><span id="topProgress">0%</span> 完成</div>
+      <button class="ghost-button" id="printBtn" type="button">列印學習紀錄</button>
+      <button class="menu-button" id="menuBtn" type="button" aria-expanded="false" aria-controls="sideNav">課程選單</button>
+    </div>
+  </header>
+
+  <aside class="sidebar" id="sideNav" aria-label="課程導覽">
+    <div class="progress-card">
+      <div class="progress-label"><b>我的研習進度</b><span id="progressText">0／7</span></div>
+      <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+      <p>勾選每個單元的完成任務，進度會保留在這台裝置。</p>
+    </div>
+    <nav>
+      <a href="#overview"><span>00</span>研習地圖</a>
+      <a href="#module-1"><span>01</span>建立教學 Notebook</a>
+      <a href="#module-2"><span>02</span>匯入金融教材</a>
+      <a href="#module-3"><span>03</span>金融概念心智圖</a>
+      <a href="#module-4"><span>04</span>教材分析與教案</a>
+      <a href="#module-5"><span>05</span>教材與題庫製作</a>
+      <a href="#module-6"><span>06</span>互動網站與遊戲</a>
+      <a href="#module-7"><span>07</span>成果分享與反思</a>
+    </nav>
+    <div class="sidebar-note">金融教育涉及真實生活決策；AI 產出需回到來源查核，避免提供個別投資建議。</div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <span class="eyebrow">150 分鐘｜教師實作工作坊</span>
+        <h1>用 Gemini Notebook<br><em>打造金融教育課程</em></h1>
+        <p>從金管會教材與金融教育資源出發，完成概念理解、教案、簡報、學習單、題庫與互動遊戲。</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#overview">開始研習</a>
+          <a class="secondary-button" href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer">開啟 Gemini Notebook</a>
+          <a class="secondary-button" href="https://padlet.com/cew12345/ai-s02672846q7wyd78a7xt" target="_blank" rel="noopener noreferrer">開啟金融研習 Padlet</a>
+        </div>
+        <div class="level-switch" aria-label="選擇學習路徑">
+          <span>我的操作路徑</span>
+          <button class="level-btn active" data-level="beginner" type="button">初階跟做</button>
+          <button class="level-btn" data-level="advanced" type="button">進階挑戰</button>
+        </div>
+      </div>
+      <img src="assets/hero-finance.png" alt="教師運用 Gemini Notebook 整理金融教育教材、心智圖、評量與互動遊戲" class="hero-image">
+    </section>
+
+    <section class="section overview" id="overview">
+      <div class="section-heading">
+        <span class="eyebrow">研習地圖</span>
+        <h2>一組金融教材，七段教學轉化</h2>
+        <p>共同示範以國小五年級為主，串連金錢規劃、金融防詐、風險與保險。完成共同任務後，再換成自己的年級與教材。</p>
+      </div>
+      <div class="journey" role="list">
+        <a href="#module-1" role="listitem"><b>01</b><span>建立 Notebook<small>15 分</small></span></a>
+        <a href="#module-2" role="listitem"><b>02</b><span>匯入教材<small>20 分</small></span></a>
+        <a href="#module-3" role="listitem"><b>03</b><span>心智圖<small>15 分</small></span></a>
+        <a href="#module-4" role="listitem"><b>04</b><span>分析與教案<small>25 分</small></span></a>
+        <a href="#module-5" role="listitem"><b>05</b><span>資源與題庫<small>35 分</small></span></a>
+        <a href="#module-6" role="listitem"><b>06</b><span>互動遊戲<small>20 分</small></span></a>
+        <a href="#module-7" role="listitem"><b>07</b><span>成果反思<small>20 分</small></span></a>
+      </div>
+      <div class="principle-strip">
+        <div><b>來源</b><span>以教材、課綱與可信網站為依據</span></div>
+        <div><b>決策</b><span>從生活情境練習選擇與說理</span></div>
+        <div><b>查核</b><span>AI 做草稿，教師核對正確性與適齡性</span></div>
+      </div>
+    </section>
+
+    <section class="module section" id="module-1" data-module="1">
+      <div class="module-copy">
+        <span class="module-number">單元 01 · 15 分鐘</span>
+        <h2>建立第一本金融教育 Notebook</h2>
+        <p class="lead">先建立專用空間，讓教材、提示詞與教學成果都留在同一個脈絡中。</p>
+        <ol class="steps">
+          <li><a class="step-link" href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer" aria-label="在新分頁開啟 Gemini Notebook">開啟 Gemini Notebook</a><span>登入 Google 帳號，建立新的 Notebook。</span></li>
+          <li><b>命名 Notebook</b><span>輸入「五年級金融教育－金錢規劃與防詐」。</span></li>
+          <li><b>辨識三區</b><span>來源放教材；對話做分析；工作室產生成果。</span></li>
+        </ol>
+        <div class="callout"><b>教師引導語</b>今天不是請 AI 替我們決定怎麼教，而是用它把教材讀得更完整、把教學想得更清楚。</div>
+        <label class="complete"><input type="checkbox" data-complete="1"><span>我已建立金融教育 Notebook 並找到三個操作區域</span></label>
+      </div>
+      <div class="visual-card compact"><img src="assets/sources-finance.png" alt="金融教育教材、繪本、防詐與保險資源匯入數位 Notebook"></div>
+    </section>
+
+    <section class="module section reverse" id="module-2" data-module="2">
+      <div class="module-copy">
+        <span class="module-number">單元 02 · 20 分鐘</span>
+        <h2>匯入與理解金融教育教材</h2>
+        <p class="lead">先選可信、必要且有權使用的來源，再讓 Gemini Notebook 協助比較不同教材的重點。</p>
+        <ol class="steps compact-steps">
+          <li><b>開啟來源區</b><span>選擇新增來源，再上傳 PDF、文件或加入可信網站。</span></li>
+          <li><b>一次少量匯入</b><span>先放 2 至 3 份同主題教材，命名時保留來源與版本。</span></li>
+          <li><b>建立查核表</b><span>記錄來源單位、發布年份、適用年級、核心概念與待確認處。</span></li>
+        </ol>
+        <div class="source-grid">
+          <div><a class="source-resource-link" href="https://padlet.com/cew12345/ai-s02672846q7wyd78a7xt" target="_blank" rel="noopener noreferrer">金融研習 Padlet</a><span>金管會教材、提示詞、遊戲與成果範例</span></div>
+          <div><a class="source-resource-link" href="https://rm.ib.gov.tw/Pages/index.aspx" target="_blank" rel="noopener noreferrer">風險管理與保險教育網</a><span>補充風險、保險與生活安全資源</span></div>
+          <div><b>建議教材組合</b><span>金錢規劃、金融防詐、金融基礎繪本與保險教材</span></div>
+        </div>
+        <div class="safety-note"><b>匯入前檢查</b><span>移除學生個資與帳號資料；不要上傳銀行帳號、付款資訊、家庭財務資料或未公開文件。</span></div>
+        <details class="checklist source-checklist">
+          <summary>來源查核表要填什麼？</summary>
+          <ul><li>來源單位與網址</li><li>發布或更新年份</li><li>適用年級與主題</li><li>可直接引用的概念</li><li>需要教師再查證之處</li></ul>
+        </details>
+        <div class="task-card level beginner-task"><span>初階任務</span><b>選 2 份教材，找出各自的核心概念與適合年級。</b></div>
+        <div class="task-card level advanced-task" hidden><span>進階挑戰</span><b>比較 3 份來源的一致與差異，列出需要教師查證的金融資訊。</b></div>
+        <label class="complete"><input type="checkbox" data-complete="2"><span>我已匯入教材並完成來源查核表</span></label>
+      </div>
+      <div class="prompt-card">
+        <div class="prompt-head"><span>提示詞｜金融教材全貌</span><button type="button" class="copy-btn">複製提示詞</button></div>
+        <pre>請根據目前 Notebook 中已加入的金融教育教材、課綱、教師提供資料與可信來源，分析本單元的完整教學架構。
+
+請整理：1. 教學重點；2. 教材地位；3. 學生前備經驗；4. 核心概念；5. 常見迷思；6. 可行的學習方法；7. 教學提醒。
+
+請使用臺灣繁體中文並標示來源。若資料不足，請寫「資料未明確說明」，不要自行補造。</pre>
+        <div class="check-row"><span>查核 1｜資料是否來自選取來源？</span><span>查核 2｜是否避免投資推銷與保證獲利？</span></div>
+      </div>
+    </section>
+
+    <section class="module section" id="module-3" data-module="3">
+      <div class="module-copy">
+        <span class="module-number">單元 03 · 15 分鐘</span>
+        <h2>用心智圖整理金融概念</h2>
+        <p class="lead">將零散知識整理成「生活情境－選擇－風險－結果」，幫助教師看見概念關係。</p>
+        <ol class="steps compact-steps">
+          <li><b>勾選來源</b><span>只選這次要比較的金融教材，避免不同主題互相干擾。</span></li>
+          <li><b>產生心智圖</b><span>在「對話」確認教材重點後，到「工作室」選擇「心智圖」。</span></li>
+          <li><b>查看並回查</b><span>在工作室開啟心智圖、展開節點，再回到來源確認概念與例子。</span></li>
+        </ol>
+        <div class="concept-flow" aria-label="示範概念序列">
+          <span>需要與想要</span><span>收入與支出</span><span>儲蓄目標</span><span>辨識詐騙</span><span>風險保護</span>
+        </div>
+        <div class="task-card level beginner-task"><span>初階任務</span><b>圈出 3 個核心概念，為每個概念找 1 個生活例子。</b></div>
+        <div class="task-card level advanced-task" hidden><span>進階挑戰</span><b>標出概念的先後層次，以及可能被學生混淆的兩組概念。</b></div>
+        <label class="complete"><input type="checkbox" data-complete="3"><span>我已完成並人工修正金融概念心智圖</span></label>
+      </div>
+      <div class="prompt-stack">
+        <div class="visual-card"><img src="assets/mindmap-finance.png" alt="需要、支出、儲蓄、防詐與風險保護組成的金融概念心智圖"></div>
+        <div class="prompt-card">
+          <div class="prompt-head"><span>提示詞｜教師版概念架構</span><button type="button" class="copy-btn">複製提示詞</button></div>
+          <pre>你是一位熟悉國中小教學的課程設計助理。請根據選取的教材，整理「五年級金融教育」的教師版概念架構。
+
+請包含核心概念、重要次概念、概念關係與先後層次、教材例子、先備知識、3 個討論問題，以及需要教師進一步確認之處。
+
+以適合轉成心智圖的階層式文字呈現；推論請明確標示，無法確認時寫「資料未明確說明」。</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="module section reverse" id="module-4" data-module="4">
+      <div class="module-copy">
+        <span class="module-number">單元 04 · 25 分鐘</span>
+        <h2>從教材分析走向金融教案</h2>
+        <p class="lead">讓學生不只記名詞，而是能在真實情境中比較選項、說明理由並採取安全行動。</p>
+        <div class="evidence-chain">
+          <div><b>學習目標</b><span>學生能做出什麼金融決策</span></div>
+          <div><b>生活情境</b><span>零用錢、購物、訊息與風險</span></div>
+          <div><b>學習證據</b><span>分類、比較、說理與行動</span></div>
+          <div><b>評量方式</b><span>情境題、任務單與口頭說明</span></div>
+        </div>
+        <details class="checklist" open>
+          <summary>金融教育教案五項檢核</summary>
+          <ul><li>概念正確且有來源</li><li>情境貼近學生生活</li><li>不蒐集家庭財務隱私</li><li>評量要求學生說明理由</li><li>包含安全求助與查證行動</li></ul>
+        </details>
+        <label class="complete"><input type="checkbox" data-complete="4"><span>我已完成一節金融教案並做人工修訂</span></label>
+      </div>
+      <div class="prompt-stack">
+        <div class="prompt-card">
+          <div class="prompt-head"><span>提示詞｜金融教育教案</span><button type="button" class="copy-btn">複製提示詞</button></div>
+          <pre>請根據目前 Notebook 中的教材、課綱、教材分析與學生迷思資料，設計五年級「金錢規劃與金融防詐」第 1 節課教案，教學時間 40 分鐘。
+
+教學活動至少包含引起動機、發展活動、總結活動與評量活動。學習目標要具體、可觀察、可評量；安排學生操作或討論；評量須對應目標與活動。
+
+最後補充預期成效、可能問題與教師提醒。若來源不足，請明確指出，不要自行補造。</pre>
+        </div>
+        <div class="prompt-card level advanced-task" hidden>
+          <div class="prompt-head"><span>進階提示詞｜迷思與差異化</span><button type="button" class="copy-btn">複製提示詞</button></div>
+          <pre>請維持相同學習目標，針對「想要就是需要」「便宜就一定划算」「網路上的投資邀請都可信」三種迷思，設計不同支持方式。每項需包含教師引導、學生任務與可觀察的學習證據。</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="module section" id="module-5" data-module="5">
+      <div class="module-copy wide-copy">
+        <span class="module-number">單元 05 · 35 分鐘</span>
+        <h2>製作學習單、簡報與金融題庫</h2>
+        <p class="lead">同一份教材可轉成多種資源，但每一份都要檢查概念正確、語言適齡、情境可行。</p>
+      </div>
+      <img src="assets/resources-finance.png" alt="教師製作金融教育簡報、學習單、題庫與評量" class="section-image">
+      <div class="resource-tabs" role="tablist" aria-label="金融教學資源類型">
+        <button id="tab-worksheet" type="button" role="tab" aria-selected="true" aria-controls="panel-worksheet" data-tab="worksheet">學習單</button>
+        <button id="tab-slides" type="button" role="tab" aria-selected="false" aria-controls="panel-slides" data-tab="slides" tabindex="-1">教學簡報</button>
+        <button id="tab-quiz" type="button" role="tab" aria-selected="false" aria-controls="panel-quiz" data-tab="quiz" tabindex="-1">題庫與評量</button>
+      </div>
+      <div class="tab-panels">
+        <article id="panel-worksheet" role="tabpanel" aria-labelledby="tab-worksheet" data-panel="worksheet">
+          <h3>金融決策學習單</h3><p>以生活情境引導學生分類需要與想要、規劃支出、辨識可疑訊息並說明理由。</p>
+          <div class="prompt-card"><div class="prompt-head"><span>提示詞｜A4 學習單</span><button type="button" class="copy-btn">複製提示詞</button></div><pre>請根據選取教材設計一份適合五年級的 A4 金融教育學習單，包含：需要與想要、零用錢規劃、金融防詐情境、風險保護與生活行動。每題都要引導學生說明理由，並保留足夠書寫空間。不要要求學生填寫家庭收入或真實帳戶資訊。</pre></div>
+        </article>
+        <article id="panel-slides" role="tabpanel" aria-labelledby="tab-slides" data-panel="slides" hidden>
+          <h3>教學簡報</h3><p>用情境、比較與提問帶動課堂，避免把金融教育做成只有名詞與定義的講述。</p>
+          <div class="prompt-card"><div class="prompt-head"><span>提示詞｜五年級簡報</span><button type="button" class="copy-btn">複製提示詞</button></div><pre>請把教材轉化為五年級金融教育簡報，使用臺灣繁體中文。以生活情境引起動機，依序呈現需要與想要、收入與支出、儲蓄目標、金融防詐與風險保護；每 3 至 4 頁安排一個討論或判斷任務，最後加入行動反思。</pre></div>
+        </article>
+        <article id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" data-panel="quiz" hidden>
+          <h3>題庫與情境評量</h3><p>建立可匯入互動遊戲的標準題庫，再由教師檢查答案、干擾選項與來源。</p>
+          <div class="prompt-card"><div class="prompt-head"><span>提示詞｜10 題標準題庫</span><button type="button" class="copy-btn">複製提示詞</button></div><pre>請根據選取的金融教育教材，設計 10 題適合五年級的四選一題目。至少一半使用虛構的生活情境，避免只考名詞記憶，也不要要求學生揭露家庭財務資訊。
+
+請用 Markdown 表格輸出，每列一題，欄位順序為：題目｜A｜B｜C｜D｜正確理由｜來源。A 欄暫時放正確答案，方便教師查核；B、C、D 放錯誤選項。實際匯入遊戲時必須打亂選項順序，並在作答後顯示正確理由。防詐題需包含查證與向可信成人求助；保險題需說明保障範圍依契約而異。若來源不能支持答案，請不要出題。</pre></div>
+        </article>
+      </div>
+      <div class="task-row">
+        <div class="task-card level beginner-task"><span>初階任務</span><b>完成一份學習單與 10 題情境題。</b></div>
+        <div class="task-card level advanced-task" hidden><span>進階挑戰</span><b>先查核 10 題，再擴增為 30 題，完成簡報、學習單與評分規準。</b></div>
+        <label class="complete"><input type="checkbox" data-complete="5"><span>我已完成並人工檢查一組金融教學資源</span></label>
+      </div>
+    </section>
+
+    <section class="module section reverse" id="module-6" data-module="6">
+      <div class="module-copy">
+        <span class="module-number">單元 06 · 20 分鐘</span>
+        <h2>把題庫變成互動網站與遊戲</h2>
+        <p class="lead">互動遊戲不是只求熱鬧；答題後的說明、重新挑戰與學習回饋，才是金融概念真正發生的地方。</p>
+        <div class="safety-note"><b>成人教師操作</b><span>由教師在 Gemini 或網頁生成工具中建立與預覽遊戲；學生只使用教師檢查完成的版本，不輸入帳號、個資或家庭財務資料。</span></div>
+        <ol class="steps compact-steps">
+          <li><b>準備題庫</b><span>先完成 10 題查核，確認答案、理由與來源。</span></li>
+          <li><b>生成網站</b><span>開啟有編輯權限的 Gemini Notebook，在「對話」輸入「製作網站」，貼上查核後的題庫與下方提示詞。</span></li>
+          <li><b>預覽測試</b><span>生成後到「工作室」開啟網站預覽；教師完整玩一次，檢查選項有打亂、錯題有回饋、手機可操作。</span></li>
+        </ol>
+        <div class="watch-cycle">
+          <div><b>輸入</b><span>已查核的四選一金融題庫</span></div>
+          <div><b>玩法</b><span>答題、回饋、關卡、商店與重試</span></div>
+          <div><b>學習</b><span>顯示理由、正確概念與行動提醒</span></div>
+        </div>
+        <div class="source-grid game-links">
+          <div><a class="source-resource-link" href="https://support.google.com/gemininotebook/answer/18945748" target="_blank" rel="noopener noreferrer">Google 網站生成說明</a><span>教師建立與預覽互動網站的操作參考</span></div>
+          <div><a class="source-resource-link" href="https://cew123452000-abby.github.io/financial-education-adventure/" target="_blank" rel="noopener noreferrer">金融教育大冒險</a><span>Padlet 收錄的互動遊戲範例</span></div>
+          <div><a class="source-resource-link" href="https://cew123452000-abby.github.io/financialrpggame/" target="_blank" rel="noopener noreferrer">金融勇士試煉</a><span>中年級金融教育 RPG 範例</span></div>
+        </div>
+        <label class="complete"><input type="checkbox" data-complete="6"><span>我已規劃一個有學習回饋的金融互動任務</span></label>
+      </div>
+      <div class="prompt-stack">
+        <div class="visual-card"><img src="assets/game-finance.png" alt="學生透過可愛角色與題庫挑戰學習儲蓄、防詐與風險保護"></div>
+        <div class="prompt-card"><div class="prompt-head"><span>提示詞｜金融題庫 RPG</span><button type="button" class="copy-btn">複製提示詞</button></div><pre>我是國小老師，想把上傳的金融教育題庫做成五年級互動 RPG 網頁。每題提供 1 個正確答案與 3 個錯誤選項，出題時要隨機排列選項位置；答對獲得金幣並顯示概念說明，答錯扣除生命值並顯示正確答案與理由。
+
+設計 5 個逐步增加難度的關卡，關卡間可使用遊戲內金幣選擇補充道具；結束時顯示成績、需複習的概念與重新挑戰按鈕。防詐題要提供查證與向可信成人求助的行動；保險題要提醒保障範圍依契約而異。美術需一致、友善、不血腥；題目、選項、生命值與金幣使用可編輯文字呈現。</pre></div>
+      </div>
+    </section>
+
+    <section class="module section reflection" id="module-7" data-module="7">
+      <div class="module-copy">
+        <span class="module-number">單元 07 · 20 分鐘</span>
+        <h2>展示我的金融教育資源包</h2>
+        <p class="lead">用兩分鐘說明教材來源、學生任務、教師人工修改，以及這份資源如何看見學生的金融決策能力。</p>
+        <div class="reflection-form">
+          <label>Gemini Notebook 幫助我看見哪個金融概念或教材關係？<textarea rows="3" data-note="q1" placeholder="在這裡記錄……"></textarea></label>
+          <label>我如何避免把金融教育變成背誦名詞或投資推銷？<textarea rows="3" data-note="q2" placeholder="在這裡記錄……"></textarea></label>
+          <label>下週可以帶回課堂實施的一項任務是什麼？<textarea rows="3" data-note="q3" placeholder="在這裡記錄……"></textarea></label>
+        </div>
+        <label class="complete"><input type="checkbox" data-complete="7"><span>我已完成分享並訂出一項課堂行動</span></label>
+      </div>
+      <div class="closing-panel">
+        <img src="assets/reflection-finance.png" alt="教師分享完成的金融教育心智圖、學習單、題庫與互動遊戲">
+        <blockquote>讓 AI 協助整理教材，讓教師專注設計真正的金融決策學習。</blockquote>
+        <button class="primary-button" id="summaryBtn" type="button">查看我的研習成果</button>
+      </div>
+    </section>
+
+    <section class="section sources-section" aria-labelledby="sourceTitle">
+      <h2 id="sourceTitle">研習資源與使用提醒</h2>
+      <div class="source-links">
+        <a class="featured-source" href="https://padlet.com/cew12345/ai-s02672846q7wyd78a7xt" target="_blank" rel="noopener noreferrer"><b>金融研習 Padlet</b><span>教材、提示詞與成果範例</span></a>
+        <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer"><b>Gemini Notebook</b><span>建立金融教育 Notebook</span></a>
+        <a href="https://rm.ib.gov.tw/Pages/index.aspx" target="_blank" rel="noopener noreferrer"><b>金融教育網站</b><span>風險管理與保險資源</span></a>
+        <a href="https://cew123452000-abby.github.io/financial-education-adventure/" target="_blank" rel="noopener noreferrer"><b>金融教育大冒險</b><span>互動網站範例</span></a>
+        <a href="https://cew123452000-abby.github.io/financialrpggame/" target="_blank" rel="noopener noreferrer"><b>金融勇士試煉</b><span>題庫 RPG 範例</span></a>
+      </div>
+      <p>AI 可能產生錯誤或不適齡的金融資訊。引用只能協助回查，不能代替教師判斷；請避免要求學生揭露家庭收入、帳戶、交易紀錄或其他敏感財務資訊。</p>
+    </section>
+  </main>
+
+  <dialog id="summaryDialog">
+    <button class="dialog-close" type="button" aria-label="關閉">×</button>
+    <span class="eyebrow">我的研習成果</span>
+    <h2>已完成 <span id="dialogCount">0</span>／7 個單元</h2>
+    <div id="dialogList" class="dialog-list"></div>
+    <p>帶回課堂前，請再次查核來源、金融概念、學生適切性與個資安全。</p>
+    <button class="primary-button" type="button" id="dialogPrint">列印或存成 PDF</button>
+  </dialog>
+
+  <dialog id="copyDialog" aria-labelledby="copyDialogTitle">
+    <button class="dialog-close copy-dialog-close" type="button" aria-label="關閉">×</button>
+    <span class="eyebrow">手動複製</span>
+    <h2 id="copyDialogTitle">請選取下方提示詞</h2>
+    <p>瀏覽器未允許自動複製。文字已全選，請使用鍵盤或裝置的複製功能。</p>
+    <textarea id="manualCopyText" rows="12" readonly></textarea>
+    <button class="secondary-button copy-dialog-close" type="button">關閉</button>
+  </dialog>
+
+  <a class="sel-floating-link" href="https://padlet.com/cew12345/ai-s02672846q7wyd78a7xt" target="_blank" rel="noopener noreferrer" aria-label="在新分頁開啟金融研習 Padlet">
+    <span>AI</span><b>金融研習 Padlet</b>
+  </a>
+  <div class="toast" id="toast" role="status" aria-live="polite">已複製提示詞</div>
+  <script src="app.js"></script>
+</body>
+</html>
